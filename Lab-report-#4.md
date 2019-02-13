@@ -16,15 +16,15 @@ For the circuits below, create a +15 and a -15 voltage source. Do this by connec
 * Unity Gain Inverting Op Amp Circuit 
 1. Gather the value given resistors, the op amp chip, wires, source, and breadboard.
 2. Set up the circuit below to create the unity gain inverting op amp circuit. Use a potentiometer as the resistor connected to VC. 
-
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/Unity%20Gain.png)
 * Moderate Gain Inverting Op Amp Circuit 
 1. Gather the value given resistors, the op amp chip, wires, source, and breadboard.
 2. Set up the circuit below to create the moderate gain inverting op amp circuit. Use a potentiometer as the resistor connected to VC.
-
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/moderate%20gain.png)
 * High Gain Inverting Op Amp Circuit 
 1. Gather the value given resistors, the op amp chip, wires, source, and breadboard.
 2. Set up the circuit below to create the high gain inverting op amp circuit. Use a potentiometer as the resistor connected to VC.
-
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/high%20gain.png)
 # Test Equipment
 * Digital Multimeter 
 * Digital Multimeter Lead Wires
