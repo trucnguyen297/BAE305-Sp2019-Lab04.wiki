@@ -43,9 +43,15 @@ For the circuits below, create a +15 and a -15 voltage source. Do this by connec
 * Lead Wire Alligator Clamps
 
 # Test Procedures
+The goal of all of the tests below were to find the values of Vo and Vi when +15 Volts and -15 Volts were applied to the circuits. 
 * Unity Gain Inverting Op Amp
 1. Complete Assembly described above.
-2.
+2. Conduct two tests, one with +15V as the source and one with -15V as the source. 
+3. To measure Vo and Vi, insert a wire in series with the components measuring. 
+4. Attach the ground digital multimeter lead to a wire inserted into the ground bus and the voltage lead to the component measuring. For an example, see the image below. 
+5. Tighten and loosen the potentiometer knob until the saturation point is reached. 
+6. Record the Vo and Vi for 8 points before, at, and after the saturation point. 
+6. Repeat steps 3 to 5 for +15 V and -15 V source.
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/Test1.jpg)
 
