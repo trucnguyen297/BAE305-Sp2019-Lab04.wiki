@@ -11,13 +11,12 @@ The goal of this lab was to explore and learn how to use op amps to construct ba
 * Resistors (Values are given)
 * Potentiometer 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+* Unity Gain Inverting Op Amp Circuit 
+
+* Moderate Gain Inverting Op Amp Circuit 
+
+* High Gain Inverting Op Amp Circuit 
+
 # Test Equipment
 * Digital Multimeter 
 * Digital Multimeter Lead Wires
