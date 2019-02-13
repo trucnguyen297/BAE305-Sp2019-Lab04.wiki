@@ -43,7 +43,23 @@ For the circuits below, create a +15 and a -15 voltage source. Do this by connec
 * Lead Wire Alligator Clamps
 
 # Test Procedures
-How did you test the system to get your results
+* Unity Gain Inverting Op Amp
+1. Complete Assembly described above.
+2.
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/Test1.jpg)
+
+* Moderate Gain Inverting Op Amp
+1. Complete Assembly described above.
+2.
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/Test2.jpg)
+
+* High Gain Inverting Op Amp
+1. Complete Assembly described above.
+2.
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/Test3.jpg)
 
 # Test Results
 What are your results?
