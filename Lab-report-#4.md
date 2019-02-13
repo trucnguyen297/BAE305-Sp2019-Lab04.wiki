@@ -4,7 +4,12 @@
 # Summary
 The goal of this lab was to explore and learn how to use op amps to construct basic amplifier and signal conditioning circuits to discover the performance limitation of each of the devices. 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+* DC Voltage Source
+* Breadboard 
+* Wires 
+* 8 pin Op Amp Chip 
+* Resistors (Values are given)
+* Potentiometer 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
