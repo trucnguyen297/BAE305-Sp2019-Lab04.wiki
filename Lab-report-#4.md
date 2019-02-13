@@ -51,19 +51,29 @@ The goal of all of the tests below were to find the values of Vo and Vi when +15
 4. Attach the ground digital multimeter lead to a wire inserted into the ground bus and the voltage lead to the component measuring. For an example, see the image below. 
 5. Tighten and loosen the potentiometer knob until the saturation point is reached. 
 6. Record the Vo and Vi for 8 points before, at, and after the saturation point. 
-6. Repeat steps 3 to 5 for +15 V and -15 V source.
+7. Repeat steps 3 to 6 for +15 V and -15 V source.
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/Test1.jpg)
 
 * Moderate Gain Inverting Op Amp
 1. Complete Assembly described above.
-2.
+2. Conduct two tests, one with +15V as the source and one with -15V as the source. 
+3. To measure Vo and Vi, insert a wire in series with the components measuring. 
+4. Attach the ground digital multimeter lead to a wire inserted into the ground bus and the voltage lead to the component measuring. For an example, see the image below. 
+5. Tighten and loosen the potentiometer knob until the saturation point is reached. 
+6. Record the Vo and Vi for 8 points before, at, and after the saturation point. 
+7. Repeat steps 3 to 6 for +15 V and -15 V source.
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/Test2.jpg)
 
 * High Gain Inverting Op Amp
 1. Complete Assembly described above.
-2.
+2. Conduct two tests, one with +15V as the source and one with -15V as the source. 
+3. To measure Vo and Vi, insert a wire in series with the components measuring. 
+4. Attach the ground digital multimeter lead to a wire inserted into the ground bus and the voltage lead to the component measuring. For an example, see the image below. 
+5. Tighten and loosen the potentiometer knob until the saturation point is reached. 
+6. Record the Vo and Vi for 8 points before, at, and after the saturation point. 
+7. Repeat steps 3 to 6 for +15 V and -15 V source.
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/Test3.jpg)
 
