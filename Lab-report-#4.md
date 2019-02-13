@@ -19,7 +19,9 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+* Digital Multimeter 
+* Digital Multimeter Lead Wires
+* Lead Wire Alligator Clamps
 # Test Procedures
 How did you test the system to get your results
 # Test Results
