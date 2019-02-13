@@ -2,8 +2,7 @@
 
 # By: Kayla Danicki and Truc Nguyen
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The goal of this lab was to explore and learn how to use op amps to construct basic amplifier and signal conditioning circuits to discover the performance limitation of each of the devices. 
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
 # Assembly Procedures
