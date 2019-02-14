@@ -79,11 +79,19 @@ The goal of all of the tests below were to find the values of Vo and Vi when +15
 
 # Test Results
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%201.png)
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%201%2C1.png)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20resullt%202.png)
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%202%2C2.png)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%203.png)
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%203%2C3.png)
 
+Part 4:
+When the frequency reaches 41.25khz. 
 # Discussion
-1. Each amplifier performs to its expected theoretical performance with regard to gain.
-2. The limits
-3. 
-4.
+1. Each amplifier performs closely to its expected theoretical performance with regard to gain. The gain values are calculated based on saturation points only, so they are not consistent. There are some decimal errors after each recording, but the range is not large and still acceptable (see test results above).
+Circuit 1: gain ~ 1.
+Circuit 2: gain ~ 35
+Circuit 3: gain ~ 290
+2. The limits of op amp circuits refer to the saturation points of each circuit. The voltage set up from voltage source were +/- 15V. Regard to the negative voltage input, maximum output voltage is 14V. While regard to the positive voltage input, maximum output voltage is 12.8V.
+3. Based on the graphs provided in Test results section, circuit 1 results line consistently and symmetrically along the theoretical linear line. However, circuit 2 and 3 perform vertical linear line instead of inclined linear line like of circuit 1. This is because while collecting data, we only measured output voltage at 12.0V or 14.0 range without expanding the range further. 
+4. According to our observation, the integrating and differentiating circuits perform the mathematical operations as expected. The differentiate op-amp converts the sine waves from the output channel to triangular-liked shape, while the integrate op amp does the opposite as it turns the triangular-liked shape to sine waves.
