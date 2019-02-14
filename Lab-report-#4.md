@@ -78,7 +78,12 @@ The goal of all of the tests below were to find the values of Vo and Vi when +15
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab04/blob/master/Test3.jpg)
 
 # Test Results
-What are your results?
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%201.png)
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20resullt%202.png)
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%203.png)
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+1. Each amplifier performs to its expected theoretical performance with regard to gain.
+2. The limits
+3. 
+4.
