@@ -84,9 +84,7 @@ The goal of all of the tests below were to find the values of Vo and Vi when +15
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%202%2C2.png)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%203.png)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab04/master/lab%204%2C%20result%203%2C3.png)
-
-Part 4:
-When the frequency reaches 41.25khz. 
+ 
 # Discussion
 1. Each amplifier performs closely to its expected theoretical performance with regard to gain. The gain values are calculated based on saturation points only, so they are not consistent. There are some decimal errors after each recording, but the range is not large and still acceptable (see test results above).
 Circuit 1: gain ~ 1.
